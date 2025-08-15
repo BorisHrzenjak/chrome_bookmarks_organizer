@@ -1,0 +1,4 @@
+requests
+rich
+aiohttp>=3.12.0
+aiodns>=3.5.0
